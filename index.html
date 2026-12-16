@@ -62,6 +62,19 @@
         .content {
             display: none;
         }
+
+        /* Contêiner da animação Lottie (substitui o <video class="logo">) */
+        #lottie-logo {
+            width: 100%;
+            max-width: 600px;
+            aspect-ratio: 16 / 9;
+            margin: 0 auto;
+        }
+        #lottie-logo svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
     </style>
 </head>
 <body>
@@ -72,9 +85,9 @@
     </audio>
     <div class="scroll-timer"></div>
     <div class="content">
-        <video class="logo" autoplay loop muted preload="auto">
-            <source src="vid/feederowl/fundo animado.webm" type="video/webm">
-        </video>
+        <!-- Antigo <video class="logo"> substituído pelo contêiner Lottie -->
+        <div id="lottie-logo"></div>
+
         <video autoplay loop muted id="background-video">
             <source src="https://feederowl.com/vid/feederowl/fundo.webm" type="video/webm">
         </video>
@@ -186,6 +199,18 @@
             .then(reg => console.log("SW registrado:", reg))
             .catch(err => console.error("Falha no SW:", err));
         }
+    </script>
+
+    <!-- Lottie: biblioteca + inicialização da animação -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.12.2/lottie.min.js"></script>
+    <script>
+        lottie.loadAnimation({
+            container: document.getElementById('lottie-logo'),
+            renderer: 'svg',
+            loop: true,
+            autoplay: true,
+            path: 'json/fundo animado.json'
+        });
     </script>
 
     <footer style="text-align: center; font-size: 10px; line-height: -1;">
