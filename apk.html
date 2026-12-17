@@ -1,22 +1,25 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8" />
-    <script>
-      window.onload = function () {
-        const a = document.createElement("a");
-        a.href = "/owl.apk";
-        a.download = "Driver OWL.apk";
-        document.body.appendChild(a);
-        a.click();
-        document.body.removeChild(a);
-
-        setTimeout(() => {
-          window.location.href = "/";
-        }, 100);
-      };
-    </script>
-  </head>
-  <body></body>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Driver OWL — baixar aplicativo</title>
+  <meta name="theme-color" content="#2e2f34">
+  <link rel="icon" type="image/x-icon" href="img/feederowl/icone.ico">
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const a = document.createElement('a');
+      a.href = '/owl.apk';
+      a.download = 'Driver OWL.apk';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () { window.location.href = '/'; }, 100);
+    });
+  </script>
+</head>
+<body style="background:#2e2f34;color:#fff;font-family:Arial,sans-serif;text-align:center;padding:40px 16px">
+  <p>Baixando o aplicativo Driver OWL…</p>
+  <p><a href="/owl.apk" download="Driver OWL.apk" style="color:#fff">Toque aqui se o download não começar</a></p>
+</body>
 </html>
-

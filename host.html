@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
   <meta property="og:title" content="Driver OWL">
   <meta property="og:description" content="Somos uma comunidade online na Steam e Discord, reunindo jogadores para partidas em grupo. Oferecemos anúncios de jogos grátis, ofertas imperdíveis e fórum para discussões e soluções. Junte-se a nós para encontrar companheiros de equipe e aproveitar a diversão dos jogos em grupo!">
@@ -10,7 +10,7 @@
   <meta property="og:url" content="https://www.feederowl.com/">
 
   <meta name="google-adsense-account" content="ca-pub-5124901329251101">
-  <meta name="theme-color" content="#2f3135">
+  <meta name="theme-color" content="#2e2f34">
 
   <title>Driver OWL</title>
 
@@ -18,7 +18,7 @@
   <link rel="icon" type="image/x-icon" href="https://feederowl.com/img/icons/Driver%20OWL.ico">
 
   <style>
-* { margin: 0; padding: 0; box-sizing: border-box; } html, body { width: 100%; height: 100%; background: #2F3135; overflow: hidden; } #pageContainer { position: fixed; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.8s ease; z-index: 1; } #pageContainer[class~="visible"] { opacity: 1; } #pageContainer iframe { width: 100%; height: 100%; border: none; background: #2F3135; } [class~="loader"] { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 8rem; height: 8rem; border: 4rem solid; border-color: rgba(255, 255, 255, 0.15) rgba(255, 255, 255, 0.25) rgba(255, 255, 255, 0.35) rgba(255, 255, 255, 0.5); border-radius: 50%; box-sizing: border-box; animation: animloader 1s linear infinite; z-index: 9999; opacity: 1; transition: opacity 0.5s ease; } .loader[class~="hidden"] { opacity: 0; pointer-events: none; } @keyframes animloader { 0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(360deg); } }
+* { margin: 0; padding: 0; box-sizing: border-box; } html, body { width: 100%; height: 100%; height: 100dvh; background: #2e2f34; overflow: hidden; } #pageContainer { position: fixed; top: 0; left: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 0.8s ease; z-index: 1; } #pageContainer[class~="visible"] { opacity: 1; } #pageContainer iframe { width: 100%; height: 100%; border: none; background: #2e2f34; } [class~="loader"] { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 8rem; height: 8rem; border: 4rem solid; border-color: rgba(255, 255, 255, 0.15) rgba(255, 255, 255, 0.25) rgba(255, 255, 255, 0.35) rgba(255, 255, 255, 0.5); border-radius: 50%; box-sizing: border-box; animation: animloader 1s linear infinite; z-index: 9999; opacity: 1; transition: opacity 0.5s ease; } .loader[class~="hidden"] { opacity: 0; pointer-events: none; } @keyframes animloader { 0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(360deg); } }
   </style>
 </head>
 
@@ -27,7 +27,7 @@
   <div class="loader" id="pageLoader"></div>
 
   <div id="pageContainer">
-    <iframe id="contentFrame" src="about:blank"></iframe>
+    <iframe id="contentFrame" src="about:blank" title="Driver OWL" allowfullscreen allow="fullscreen"></iframe>
   </div>
 
   <script>

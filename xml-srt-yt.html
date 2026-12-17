@@ -1,6 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#121212">
     <title>Conversor de Legendas XML para SRT</title>
     <style>
         body {
@@ -10,6 +13,8 @@
             margin: 0;
             padding: 20px;
             min-height: 100vh;
+            min-height: 100dvh;
+            box-sizing: border-box;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -20,7 +25,7 @@
         }
         .converter-container {
             background-color: #1e1e1e;
-            padding: 30px;
+            padding: clamp(16px, 5vw, 30px);
             border-radius: 8px;
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
             width: 100%;
@@ -37,8 +42,9 @@
             border-radius: 6px;
             resize: vertical;
             display: block;
-            font-size: 14px;
+            font-size: 16px;
             line-height: 1.5;
+            box-sizing: border-box;
         }
         button {
             padding: 12px 0;
