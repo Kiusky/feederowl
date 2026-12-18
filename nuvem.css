@@ -27,13 +27,19 @@ body {
   pointer-events: none;
 }
 
-#topVideo {
+#topAnimation {
   width: 100%;
   max-width: 500px;
-  height: auto;
-  border-radius: 10px;
+  aspect-ratio: 1635 / 1080;
   margin-bottom: 10px;
   flex-shrink: 0;
+  pointer-events: none;
+}
+
+#topAnimation svg {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 #topbar {
@@ -63,6 +69,7 @@ body {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  margin-top: calc(-1 * min(72px, 14.4vw));
   margin-bottom: 10px;
   gap: 8px;
   flex-shrink: 0;
